@@ -1,0 +1,3 @@
+[submodule "pts24-java-exception-team"]
+	path = pts24-java-exception-team
+	url = https://github.com/tomas-magat/pts24-java-exception-team
